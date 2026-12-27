@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+*.log
+.ssh
+
+# IDE and editor files
+.vscode/
+.claude/settings.local.json
+
+# Windows reserved device names
+nul
+null
+
+# Files
+arxiv/
+# docs/
+sandbox/
+# eda/
+
+# Personal terminal history
+.lesshst
+graphify-out/

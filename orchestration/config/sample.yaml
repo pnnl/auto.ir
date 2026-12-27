@@ -1,0 +1,18 @@
+# Sample and catalyst descriptors passed to experiment_parameters
+
+sample:
+  notebook:
+  metal:
+  support:
+
+  # Catalyst mass [g]
+  mass:
+
+  # Metal loading [wt.%]
+  metal_load:
+
+  # Metal molar mass [g/mol]
+  metal_molar_mass:
+
+  # Support surface area [m^2/g]
+  support_sa:
